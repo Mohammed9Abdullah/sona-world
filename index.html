@@ -7,335 +7,331 @@
 <title>Sona's Little World ❤️</title>
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
- min-height:100vh;
- color:#fff8fc;
- font-family:"Segoe UI",Tahoma,Arial,sans-serif;
- background:radial-gradient(ellipse at 50% 30%,#765274,#392744 48%,#1d172b);
- display:grid;
- place-items:center;
- padding:20px;
- overflow-x:hidden;
+body {
+  min-height: 100vh;
+  color: #fff8fc;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: radial-gradient(ellipse at 50% 30%, #765274, #392744 48%, #1d172b);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow-x: hidden;
 }
 
-button{
- border:0;
- border-radius:999px;
- padding:14px 28px;
- cursor:pointer;
- color:#43263e;
- font-size:1rem;
- font-weight:700;
- background:linear-gradient(110deg,#ffe0ec,#d9b7e8);
- box-shadow:0 8px 28px #e7a8ce40;
- transition:transform .25s,opacity .25s;
- touch-action:manipulation;
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 28px;
+  cursor: pointer;
+  color: #43263e;
+  font-size: 1rem;
+  font-weight: 700;
+  background: linear-gradient(110deg, #ffe0ec, #d9b7e8);
+  box-shadow: 0 8px 28px #e7a8ce40;
+  transition: transform .25s, opacity .25s;
+  touch-action: manipulation;
 }
 
-button:hover{
- transform:translateY(-3px);
+button:hover {
+  transform: translateY(-3px);
 }
 
-button:disabled{
- opacity:.6;
- cursor:wait;
+button:disabled {
+  opacity: .6;
+  cursor: wait;
 }
 
-.hidden{
- display:none!important;
+.hidden {
+  display: none !important;
 }
 
 /* الخلفية */
-.glow{
- position:fixed;
- width:38rem;
- height:38rem;
- border-radius:50%;
- background:radial-gradient(circle,#e99bc455,transparent 68%);
- top:-18rem;
- left:-12rem;
- pointer-events:none;
+.glow {
+  position: fixed;
+  width: 38rem;
+  height: 38rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, #e99bc455, transparent 68%);
+  top: -18rem;
+  left: -12rem;
+  pointer-events: none;
 }
 
-#petals{
- position:fixed;
- inset:0;
- overflow:hidden;
- pointer-events:none;
- z-index:10;
+#petals {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 10;
 }
 
-.petal{
- position:absolute;
- top:-10vh;
- color:#ffd6e6;
- opacity:.5;
- animation:fall linear infinite;
+.petal {
+  position: absolute;
+  top: -10vh;
+  color: #ffd6e6;
+  opacity: .5;
+  animation: fall linear infinite;
 }
 
-@keyframes fall{
- to{
-  transform:translate3d(8vw,115vh,0) rotate(420deg);
- }
+@keyframes fall {
+  to {
+    transform: translate3d(8vw, 115vh, 0) rotate(420deg);
+  }
 }
 
 /* البطاقات */
-.card{
- position:relative;
- width:min(92vw,720px);
- min-height:350px;
- padding:48px 28px;
- text-align:center;
- border:1px solid #ffffff30;
- border-radius:30px;
- background:linear-gradient(145deg,#ffffff20,#ffffff08);
- box-shadow:0 25px 90px #09051180;
- backdrop-filter:blur(14px);
- animation:appear 1.2s ease both;
- overflow:hidden;
+.card {
+  position: relative;
+  width: min(92vw, 720px);
+  min-height: 350px;
+  padding: 48px 28px;
+  text-align: center;
+  border: 1px solid #ffffff30;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #ffffff20, #ffffff08);
+  box-shadow: 0 25px 90px #09051180;
+  backdrop-filter: blur(14px);
+  animation: appear 1.2s ease both;
+  overflow: hidden;
 }
 
-@keyframes appear{
- from{
-  opacity:0;
-  transform:translateY(18px);
- }
- to{
-  opacity:1;
-  transform:none;
- }
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
-.eyebrow{
- color:#f7c8dc;
- letter-spacing:4px;
- font-size:.75rem;
+.eyebrow {
+  color: #f7c8dc;
+  letter-spacing: 4px;
+  font-size: .75rem;
 }
 
-h1{
- margin:18px 0 12px;
- font-family:Georgia,serif;
- font-size:clamp(3.5rem,12vw,6rem);
- font-weight:500;
- color:#ffe4ef;
- text-shadow:0 0 28px #f6a8ce88;
+h1 {
+  margin: 18px 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(3.5rem, 12vw, 6rem);
+  font-weight: 500;
+  color: #ffe4ef;
+  text-shadow: 0 0 28px #f6a8ce88;
 }
 
-p{
- color:#fff0f7;
- font-size:1.08rem;
- line-height:2.2;
- margin:20px auto;
+p {
+  color: #fff0f7;
+  font-size: 1.08rem;
+  line-height: 2.2;
+  margin: 20px auto;
 }
 
 /* زر الموسيقى */
-#musicButton{
- position:fixed;
- bottom:18px;
- left:18px;
- padding:10px 16px;
- color:#fff1f8;
- background:#ffffff18;
- border:1px solid #ffffff35;
- font-size:.85rem;
- z-index:20;
+#musicButton {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  padding: 10px 16px;
+  color: #fff1f8;
+  background: #ffffff18;
+  border: 1px solid #ffffff35;
+  font-size: .85rem;
+  z-index: 20;
 }
 
 /* خلفية صور سونا */
-#photoSlideshow{
- position:absolute;
- inset:0;
- z-index:0;
- overflow:hidden;
- border-radius:30px;
- background:#392744;
+#photoSlideshow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #392744;
 }
 
-.slide{
- position:absolute;
- inset:0;
- width:100%;
- height:100%;
- object-fit:cover;
- opacity:0;
- transition:opacity 2s ease;
- filter:brightness(.48) saturate(.9);
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 2s ease;
+  filter: brightness(.48) saturate(.9);
 }
 
-.slide.active{
- opacity:1;
+.slide.active {
+  opacity: 1;
 }
 
-#apologyScreen::after{
- content:"";
- position:absolute;
- inset:0;
- background:linear-gradient(
-  145deg,
-  #57284c99,
-  #24182ddd
- );
- z-index:1;
- pointer-events:none;
+#apologyScreen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, #57284c99, #24182ddd);
+  z-index: 1;
+  pointer-events: none;
 }
 
-.content{
- position:relative;
- z-index:2;
+.content {
+  position: relative;
+  z-index: 2;
 }
 
-#apologyText{
- min-height:150px;
- max-width:570px;
- margin:25px auto;
- line-height:2.4;
- font-size:1.08rem;
+#apologyText {
+  min-height: 150px;
+  max-width: 570px;
+  margin: 25px auto;
+  line-height: 2.4;
+  font-size: 1.08rem;
 }
 
-.word{
- display:inline-block;
- opacity:0;
- transform:translateY(8px);
- animation:wordIn .65s ease forwards;
- margin-inline:3px;
+.word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: wordIn .65s ease forwards;
+  margin-inline: 3px;
 }
 
-@keyframes wordIn{
- to{
-  opacity:1;
-  transform:translateY(0);
- }
+@keyframes wordIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-#voiceHint{
- margin-top:15px;
- color:#ffe4ef;
- font-size:.95rem;
+#voiceHint {
+  margin-top: 15px;
+  color: #ffe4ef;
+  font-size: .95rem;
 }
 
 /* المفاجأة الأخيرة */
-#finalScreen{
- background:linear-gradient(145deg,#765274,#392744);
+#finalScreen {
+  background: linear-gradient(145deg, #765274, #392744);
 }
 
-.final-photo{
- width:100%;
- max-height:55vh;
- object-fit:contain;
- border-radius:18px;
- margin:22px auto;
- box-shadow:0 12px 45px #09051199;
+.final-photo {
+  width: 100%;
+  max-height: 55vh;
+  object-fit: contain;
+  border-radius: 18px;
+  margin: 22px auto;
+  box-shadow: 0 12px 45px #09051199;
 }
 
 /* القلوب */
-.heart{
- font-size:4rem;
- color:#ff9fc8;
- display:inline-block;
- animation:heartbeat 1.15s infinite;
+.heart {
+  font-size: 4rem;
+  color: #ff9fc8;
+  display: inline-block;
+  animation: heartbeat 1.15s infinite;
 }
 
-@keyframes heartbeat{
- 0%,100%{transform:scale(1)}
- 15%{transform:scale(1.2)}
- 30%{transform:scale(1)}
- 45%{transform:scale(1.13)}
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.2); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.13); }
 }
 
 /* سؤال المسامحة */
-#forgiveness{
- margin-top:25px;
- padding:25px 10px;
- border-top:1px solid #ffffff35;
+#forgiveness {
+  margin-top: 25px;
+  padding: 25px 10px;
+  border-top: 1px solid #ffffff35;
 }
 
-#forgiveness h2{
- color:#ffe4ef;
- font-size:clamp(1.5rem,5vw,2.2rem);
- margin-bottom:12px;
+#forgiveness h2 {
+  color: #ffe4ef;
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  margin-bottom: 12px;
 }
 
-#forgiveness p{
- font-size:1rem;
+#forgiveness p {
+  font-size: 1rem;
 }
 
-.love-buttons{
- position:relative;
- width:min(100%,420px);
- height:130px;
- margin:20px auto 0;
+.love-buttons {
+  position: relative;
+  width: min(100%, 420px);
+  height: 130px;
+  margin: 20px auto 0;
 }
 
-#forgiveButton{
- position:absolute;
- left:10%;
- top:35px;
- background:linear-gradient(110deg,#ffe0ec,#f4a9ca);
- color:#542642;
- z-index:2;
+#forgiveButton {
+  position: absolute;
+  left: 10%;
+  top: 35px;
+  background: linear-gradient(110deg, #ffe0ec, #f4a9ca);
+  color: #542642;
+  z-index: 2;
 }
 
-#notForgiveButton{
- position:absolute;
- right:10%;
- top:35px;
- background:#ffffff20;
- color:white;
- border:1px solid #ffffff65;
- z-index:3;
+#notForgiveButton {
+  position: absolute;
+  right: 10%;
+  top: 35px;
+  background: #ffffff20;
+  color: white;
+  border: 1px solid #ffffff65;
+  z-index: 3;
 }
 
 /* رسالة الحب */
-#loveMessage{
- display:none;
- margin-top:30px;
- animation:appear 1s ease both;
+#loveMessage {
+  display: none;
+  margin-top: 30px;
+  animation: appear 1s ease both;
 }
 
-#loveMessage h1{
- font-size:clamp(2.5rem,9vw,4rem);
- color:#ffcee2;
+#loveMessage h1 {
+  font-size: clamp(2.5rem, 9vw, 4rem);
+  color: #ffcee2;
 }
 
-.love-heart{
- font-size:3rem;
- display:inline-block;
- animation:heartbeat 1s infinite;
+.love-heart {
+  font-size: 3rem;
+  display: inline-block;
+  animation: heartbeat 1s infinite;
 }
 
-.floating-heart{
- position:fixed;
- bottom:-30px;
- animation:heartFloat 4s linear forwards;
- pointer-events:none;
- z-index:30;
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  animation: heartFloat 4s linear forwards;
+  pointer-events: none;
+  z-index: 30;
 }
 
-@keyframes heartFloat{
- to{
-  transform:translateY(-110vh) rotate(35deg);
-  opacity:0;
- }
+@keyframes heartFloat {
+  to {
+    transform: translateY(-110vh) rotate(35deg);
+    opacity: 0;
+  }
 }
 
-@media(max-width:480px){
- .card{
-  padding:40px 19px;
- }
+@media (max-width: 480px) {
+  .card {
+    padding: 40px 19px;
+  }
 
- #apologyScreen{
-  min-height:530px;
- }
+  #apologyScreen {
+    min-height: 530px;
+  }
 
- .love-buttons{
-  height:150px;
- }
+  .love-buttons {
+    height: 150px;
+  }
 }
 </style>
 </head>
@@ -345,198 +341,168 @@ p{
 <div class="glow"></div>
 <div id="petals"></div>
 
-<!-- ======================
-     شاشة الترحيب
-====================== -->
-
+<!-- شاشة الترحيب -->
 <main class="card" id="welcomeScreen">
 
- <div class="eyebrow">
-  A LITTLE WORLD MADE FOR YOU
- </div>
-
- <h1>Sona</h1>
-
- <p>
-  في حاجة صغيرة عملتها عشانك…
-  <br>
-  خدي راحتك وافتحي عالمك ❤️
- </p>
-
- <button id="startButton">
-  افتحي عالمك ❤️
- </button>
-
- <div id="status" style="margin-top:16px;font-size:13px">
-  اضغطي الزر عشان تبدأ الرحلة
- </div>
-
-</main>
-
-<!-- ======================
-     شاشة الاعتذار
-====================== -->
-
-<main class="card hidden" id="apologyScreen">
-
- <div id="photoSlideshow"></div>
-
- <div class="content">
-
   <div class="eyebrow">
-   A NOTE FROM MY HEART
+    A LITTLE WORLD MADE FOR YOU
   </div>
 
-  <h1 style="font-size:clamp(2.6rem,9vw,4.4rem)">
-   For Sona
-  </h1>
-
-  <p id="apologyText"></p>
-
-  <button id="voiceButton" class="hidden">
-   اسمعي رسالتي ❤️
-  </button>
-
-  <div id="voiceHint" class="hidden">
-   رسالة صغيرة من قلبي ليكِ ❤️
-  </div>
-
- </div>
-</main>
-
-<!-- ======================
-     المفاجأة الأخيرة
-====================== -->
-
-<main class="card hidden" id="finalScreen">
-
- <div class="eyebrow">
-  ONE LAST THING...
- </div>
-
- <div class="heart">♥</div>
-
- <h1 style="font-size:clamp(2.5rem,9vw,4rem)">
-  Sona ❤️
- </h1>
-
- <img
-  src="assets/10.webp"
-  class="final-photo"
-  alt="مفاجأة سونا">
-
- <p>
-  سونا، أنا آسف لو زعلتك في أي حاجة.
-  <br>
-  إنتِ غالية عندي ووجودك بيفرق معاي.
-  <br>
-  ربنا يسعد قلبك ويبعد عنك أي زعل،
-  <br>
-  ويخلي أيامنا كلها فرح وراحة. ❤️
- </p>
-
- <!-- سؤال المسامحة -->
-
- <div id="forgiveness">
-
-  <h2>طيب يا سونا... 🥺❤️</h2>
-
-  <p>بعد كل الكلام ده، مسامحاني؟</p>
-
-  <div class="love-buttons">
-
-   <button id="forgiveButton">
-    مسامحاك ❤️
-   </button>
-
-   <button id="notForgiveButton">
-    ما مسامحاك 😏
-   </button>
-
-  </div>
-
- </div>
-
- <!-- رسالة الحب النهائية -->
-
- <div id="loveMessage">
-
-  <div class="love-heart">❤️</div>
-
-  <h1>بحبك شديد يا سونا</h1>
+  <h1>Sona</h1>
 
   <p>
-   إنتِ أجمل حاجة حصلت لي،
-   <br>
-   وابتسامتك عندي بالدنيا كلها.
-   <br>
-   ربنا يخليكِ لقلبي يا أجمل سونا ❤️
+    في حاجة صغيرة عملتها عشانك…
+    <br>
+    خدي راحتك وافتحي عالمك ❤️
   </p>
 
-  <div class="love-heart">💕</div>
+  <button id="startButton">
+    افتحي عالمك ❤️
+  </button>
 
- </div>
+  <div id="status" style="margin-top:16px;font-size:13px">
+    اضغطي الزر عشان تبدأ الرحلة
+  </div>
 
 </main>
 
-<!-- ======================
-     زر الموسيقى
-====================== -->
+<!-- شاشة الاعتذار -->
+<main class="card hidden" id="apologyScreen">
 
+  <div id="photoSlideshow"></div>
+
+  <div class="content">
+
+    <div class="eyebrow">
+      A NOTE FROM MY HEART
+    </div>
+
+    <h1 style="font-size:clamp(2.6rem,9vw,4.4rem)">
+      For Sona
+    </h1>
+
+    <p id="apologyText"></p>
+
+    <button id="voiceButton" class="hidden">
+      اسمعي رسالتي ❤️
+    </button>
+
+    <div id="voiceHint" class="hidden">
+      رسالة صغيرة من قلبي ليكِ ❤️
+    </div>
+
+  </div>
+</main>
+
+<!-- المفاجأة الأخيرة -->
+<main class="card hidden" id="finalScreen">
+
+  <div class="eyebrow">
+    ONE LAST THING...
+  </div>
+
+  <div class="heart">♥</div>
+
+  <h1 style="font-size:clamp(2.5rem,9vw,4rem)">
+    Sona ❤️
+  </h1>
+
+  <img
+    src="10.webp"
+    class="final-photo"
+    alt="مفاجأة سونا">
+
+  <p>
+    سونا، أنا آسف لو زعلتك في أي حاجة.
+    <br>
+    إنتِ غالية عندي ووجودك بيفرق معاي.
+    <br>
+    ربنا يسعد قلبك ويبعد عنك أي زعل،
+    <br>
+    ويخلي أيامنا كلها فرح وراحة. ❤️
+  </p>
+
+  <!-- سؤال المسامحة -->
+  <div id="forgiveness">
+
+    <h2>طيب يا سونا... 🥺❤️</h2>
+
+    <p>بعد كل الكلام ده، مسامحاني؟</p>
+
+    <div class="love-buttons">
+
+      <button id="forgiveButton">
+        مسامحاك ❤️
+      </button>
+
+      <button id="notForgiveButton">
+        ما مسامحاك 😏
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- رسالة الحب النهائية -->
+  <div id="loveMessage">
+
+    <div class="love-heart">❤️</div>
+
+    <h1>بحبك شديد يا سونا</h1>
+
+    <p>
+      إنتِ أجمل حاجة حصلت لي،
+      <br>
+      وابتسامتك عندي بالدنيا كلها.
+      <br>
+      ربنا يخليكِ لقلبي يا أجمل سونا ❤️
+    </p>
+
+    <div class="love-heart">💕</div>
+
+  </div>
+
+</main>
+
+<!-- زر الموسيقى -->
 <button id="musicButton">
- إيقاف الموسيقى
+  إيقاف الموسيقى
 </button>
 
 <!-- الأغاني -->
-
 <audio
- id="welcomeMusic"
- src="assets/welcome-song.mp3"
- preload="auto"
- loop>
+  id="welcomeMusic"
+  src="welcome-song.mp3"
+  preload="auto"
+  loop>
 </audio>
 
 <audio
- id="apologyMusic"
- src="assets/apology-song.mp3"
- preload="auto"
- loop>
+  id="apologyMusic"
+  src="apology-song.mp3"
+  preload="auto"
+  loop>
 </audio>
 
-<!-- تسجيل صوتك -->
-
+<!-- تسجيلك الصوتي -->
 <audio
- id="voiceMessage"
- src="assets/voice-message.mp4"
- preload="auto">
+  id="voiceMessage"
+  src="voice-message.mp4"
+  preload="auto">
 </audio>
 
 <script>
 
-/* ======================
-   العناصر الأساسية
-====================== */
+/* العناصر الأساسية */
 
-const welcome =
- document.getElementById("welcomeMusic");
+const welcome = document.getElementById("welcomeMusic");
+const apology = document.getElementById("apologyMusic");
+const voiceMessage = document.getElementById("voiceMessage");
 
-const apology =
- document.getElementById("apologyMusic");
-
-const voiceMessage =
- document.getElementById("voiceMessage");
-
-const startButton =
- document.getElementById("startButton");
-
-const musicButton =
- document.getElementById("musicButton");
-
-const voiceButton =
- document.getElementById("voiceButton");
-
-const apologyText =
- document.getElementById("apologyText");
+const startButton = document.getElementById("startButton");
+const musicButton = document.getElementById("musicButton");
+const voiceButton = document.getElementById("voiceButton");
+const apologyText = document.getElementById("apologyText");
 
 let currentMusic = welcome;
 let transitionRunning = false;
@@ -545,449 +511,397 @@ let musicMuted = false;
 let musicWasPlaying = false;
 let voiceStarted = false;
 
-/* ======================
-   بداية الرحلة
-====================== */
+/* بداية الرحلة */
 
-startButton.addEventListener("click",async()=>{
+startButton.addEventListener("click", async () => {
 
- if(transitionRunning)return;
+  if (transitionRunning) return;
 
- startButton.disabled = true;
+  startButton.disabled = true;
 
- try{
+  try {
 
-  await welcome.play();
+    await welcome.play();
+    welcome.volume = musicMuted ? 0 : .32;
 
-  welcome.volume = musicMuted ? 0 : .32;
+    currentMusic = welcome;
 
-  currentMusic = welcome;
+    document.getElementById("status").textContent =
+      "الموسيقى شغالة بهدوء 🎵";
 
-  document.getElementById("status").textContent =
-   "الموسيقى شغالة بهدوء 🎵";
+    setTimeout(beginApologyScene, 1400);
 
-  setTimeout(beginApologyScene,1400);
+  } catch (error) {
 
- }catch(error){
+    document.getElementById("status").textContent =
+      "تعذر تشغيل أغنية الترحيب. تأكدي من وجود الملف بجانب index.html";
 
-  document.getElementById("status").textContent =
-   "تأكدي من وجود welcome-song.mp3 داخل assets";
+    startButton.disabled = false;
 
-  startButton.disabled = false;
-
- }
+  }
 
 });
 
-/* ======================
-   الانتقال السينمائي
-====================== */
+/* الانتقال السينمائي */
 
-function beginApologyScene(){
+function beginApologyScene() {
 
- if(transitionRunning)return;
+  if (transitionRunning) return;
 
- transitionRunning = true;
+  transitionRunning = true;
 
- const duration = 4200;
- const steps = 42;
- let step = 0;
+  const duration = 4200;
+  const steps = 42;
+  let step = 0;
 
- const startVolume = welcome.volume;
+  const startVolume = welcome.volume;
 
- apology.currentTime = 0;
- apology.volume = 0;
- apology.playbackRate = 1;
+  apology.currentTime = 0;
+  apology.volume = 0;
+  apology.playbackRate = 1;
 
- apology.play().then(()=>{
+  apology.play().then(() => {
 
-  currentMusic = apology;
+    currentMusic = apology;
 
-  const timer = setInterval(()=>{
+    const timer = setInterval(() => {
 
-   step++;
+      step++;
 
-   const progress = Math.min(step/steps,1);
+      const progress = Math.min(step / steps, 1);
 
-   // الأغنية الأولى تهدى وتتباطأ
+      // الأغنية الأولى تهدى وتتباطأ
+      welcome.volume = startVolume * (1 - progress);
+      welcome.playbackRate = 1 - (.22 * progress);
 
-   welcome.volume =
-    startVolume*(1-progress);
+      // الأغنية الثانية تدخل تدريجياً
+      apology.volume = musicMuted ? 0 : .32 * progress;
 
-   welcome.playbackRate =
-    1-(.22*progress);
+      if (progress >= 1) {
 
-   // الأغنية الثانية تدخل تدريجياً
+        clearInterval(timer);
 
-   apology.volume =
-    musicMuted ? 0 : .32*progress;
+        welcome.pause();
+        welcome.currentTime = 0;
+        welcome.playbackRate = 1;
 
-   if(progress>=1){
+        showApology();
 
-    clearInterval(timer);
+      }
 
-    welcome.pause();
-    welcome.currentTime = 0;
-    welcome.playbackRate = 1;
+    }, duration / steps);
+
+  }).catch(() => {
 
     showApology();
 
-   }
-
-  },duration/steps);
-
- }).catch(()=>{
-
-  showApology();
-
- });
+  });
 
 }
 
-/* ======================
-   شاشة الاعتذار
-====================== */
+/* شاشة الاعتذار */
 
-function showApology(){
+function showApology() {
 
- document.getElementById("welcomeScreen")
-  .classList.add("hidden");
+  document.getElementById("welcomeScreen")
+    .classList.add("hidden");
 
- document.getElementById("apologyScreen")
-  .classList.remove("hidden");
+  document.getElementById("apologyScreen")
+    .classList.remove("hidden");
 
- startSlideshow();
+  startSlideshow();
 
- const message =
- "سونا، أنا آسف لو زعلتك. ما كان قصدي أخليك تحسي إني ما مهتم بيك. كان المفروض أكون واضح معاك بدل ما أقول إني حأنوم وبعدها أدخل ألعب. إنتِ غالية عليّ ووجودك بيفرق معاي، وزعلك ما حاجة بسيطة عندي. حقك عليّ، وبتمنى تديني فرصة أصلّح الموقف وأفرّح قلبك.";
+  const message =
+    "سونا، أنا آسف لو زعلتك. ما كان قصدي أخليك تحسي إني ما مهتم بيك. كان المفروض أكون واضح معاك بدل ما أقول إني حأنوم وبعدها أدخل ألعب. إنتِ غالية عليّ ووجودك بيفرق معاي، وزعلك ما حاجة بسيطة عندي. حقك عليّ، وبتمنى تديني فرصة أصلّح الموقف وأفرّح قلبك.";
 
- const words = message.split(/\s+/);
+  const words = message.split(/\s+/);
 
- apologyText.innerHTML = "";
+  apologyText.innerHTML = "";
 
- words.forEach((word,index)=>{
+  words.forEach((word, index) => {
 
-  const span = document.createElement("span");
+    const span = document.createElement("span");
 
-  span.className = "word";
-  span.textContent = word;
+    span.className = "word";
+    span.textContent = word;
 
-  span.style.animationDelay =
-   (index*.23)+"s";
+    span.style.animationDelay = (index * .23) + "s";
 
-  apologyText.appendChild(span);
+    apologyText.appendChild(span);
+    apologyText.appendChild(document.createTextNode(" "));
 
-  apologyText.appendChild(
-   document.createTextNode(" ")
-  );
+  });
 
- });
+  setTimeout(() => {
 
- setTimeout(()=>{
+    voiceButton.classList.remove("hidden");
 
-  voiceButton.classList.remove("hidden");
+    document.getElementById("voiceHint")
+      .classList.remove("hidden");
 
-  document.getElementById("voiceHint")
-   .classList.remove("hidden");
-
- },words.length*230+900);
+  }, words.length * 230 + 900);
 
 }
 
-/* ======================
-   عرض الصور من 1 إلى 9
-====================== */
+/* عرض الصور من 1 إلى 9 */
 
-function startSlideshow(){
+function startSlideshow() {
 
- const container =
-  document.getElementById("photoSlideshow");
+  const container = document.getElementById("photoSlideshow");
 
- container.innerHTML = "";
+  container.innerHTML = "";
 
- for(let i=1;i<=9;i++){
+  for (let i = 1; i <= 9; i++) {
 
-  const img = document.createElement("img");
+    const img = document.createElement("img");
 
-  img.src = `assets/${i}.webp`;
+    img.src = `${i}.webp`;
 
-  img.className =
-   i===1 ? "slide active" : "slide";
+    img.className = i === 1 ? "slide active" : "slide";
+    img.alt = `Sona ${i}`;
 
-  img.alt = `Sona ${i}`;
+    container.appendChild(img);
 
-  container.appendChild(img);
-
-  img.onerror = ()=>{
-   console.warn("الصورة غير موجودة:",img.src);
-  };
-
- }
-
- const slides =
-  [...container.querySelectorAll(".slide")];
-
- let index = 0;
-
- if(slideshowTimer){
-  clearInterval(slideshowTimer);
- }
-
- slideshowTimer = setInterval(()=>{
-
-  slides[index].classList.remove("active");
-
-  index = (index+1)%slides.length;
-
-  slides[index].classList.add("active");
-
- },5000);
-
-}
-
-/* ======================
-   تشغيل تسجيلك الصوتي
-====================== */
-
-voiceButton.addEventListener("click",async()=>{
-
- if(voiceStarted)return;
-
- try{
-
-  musicWasPlaying = !currentMusic.paused;
-
-  if(musicWasPlaying){
-
-   currentMusic.volume =
-    musicMuted ? 0 : .06;
+    img.onerror = () => {
+      console.warn("الصورة غير موجودة:", img.src);
+    };
 
   }
 
-  voiceStarted = true;
+  const slides = [...container.querySelectorAll(".slide")];
 
-  voiceButton.disabled = true;
+  let index = 0;
 
-  await voiceMessage.play();
-
-  document.getElementById("voiceHint").textContent =
-   "اسمعيني للآخر يا سونا ❤️";
-
- }catch(error){
-
-  voiceStarted = false;
-
-  voiceButton.disabled = false;
-
-  if(musicWasPlaying && !musicMuted){
-   currentMusic.volume = .32;
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
   }
 
-  document.getElementById("voiceHint").textContent =
-   "تأكدي من وجود voice-message.mp4 داخل assets";
+  slideshowTimer = setInterval(() => {
 
- }
+    slides[index].classList.remove("active");
+
+    index = (index + 1) % slides.length;
+
+    slides[index].classList.add("active");
+
+  }, 5000);
+
+}
+
+/* تشغيل تسجيلك الصوتي */
+
+voiceButton.addEventListener("click", async () => {
+
+  if (voiceStarted) return;
+
+  try {
+
+    musicWasPlaying = !currentMusic.paused;
+
+    if (musicWasPlaying) {
+      currentMusic.volume = musicMuted ? 0 : .06;
+    }
+
+    voiceStarted = true;
+    voiceButton.disabled = true;
+
+    await voiceMessage.play();
+
+    document.getElementById("voiceHint").textContent =
+      "اسمعيني للآخر يا سونا ❤️";
+
+  } catch (error) {
+
+    voiceStarted = false;
+    voiceButton.disabled = false;
+
+    if (musicWasPlaying && !musicMuted) {
+      currentMusic.volume = .32;
+    }
+
+    document.getElementById("voiceHint").textContent =
+      "تعذر تشغيل التسجيل الصوتي. تأكدي من وجود الملف بجانب index.html";
+
+  }
 
 });
 
-/* ======================
-   انتهاء تسجيلك
-====================== */
+/* انتهاء تسجيلك */
 
-voiceMessage.addEventListener("ended",()=>{
+voiceMessage.addEventListener("ended", () => {
 
- currentMusic.volume = musicMuted ? 0 : .32;
+  currentMusic.volume = musicMuted ? 0 : .32;
 
- document.getElementById("apologyScreen")
-  .classList.add("hidden");
+  document.getElementById("apologyScreen")
+    .classList.add("hidden");
 
- document.getElementById("finalScreen")
-  .classList.remove("hidden");
+  document.getElementById("finalScreen")
+    .classList.remove("hidden");
 
- if(slideshowTimer){
-  clearInterval(slideshowTimer);
- }
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
+  }
 
 });
 
 /* في حالة خطأ التسجيل */
 
-voiceMessage.addEventListener("error",()=>{
+voiceMessage.addEventListener("error", () => {
 
- voiceStarted = false;
+  voiceStarted = false;
+  voiceButton.disabled = false;
 
- voiceButton.disabled = false;
-
- document.getElementById("voiceHint").textContent =
-  "في مشكلة في ملف التسجيل، تأكدي من اسمه ومكانه.";
+  document.getElementById("voiceHint").textContent =
+    "في مشكلة في ملف التسجيل، تأكدي من اسمه ومكانه.";
 
 });
 
-/* ======================
-   التحكم في الموسيقى
-====================== */
+/* التحكم في الموسيقى */
 
-musicButton.addEventListener("click",()=>{
+musicButton.addEventListener("click", () => {
 
- musicMuted = !musicMuted;
+  musicMuted = !musicMuted;
 
- if(musicMuted){
+  if (musicMuted) {
 
-  welcome.pause();
-  apology.pause();
+    welcome.pause();
+    apology.pause();
 
-  musicButton.textContent = "تشغيل الموسيقى";
+    musicButton.textContent = "تشغيل الموسيقى";
 
- }else{
+  } else {
 
-  if(!voiceMessage.paused){
+    if (!voiceMessage.paused) {
 
-   currentMusic.volume = .06;
+      currentMusic.volume = .06;
 
-  }else{
+    } else {
 
-   currentMusic.volume = .32;
+      currentMusic.volume = .32;
+      currentMusic.play().catch(() => {});
 
-   currentMusic.play().catch(()=>{});
+    }
+
+    musicButton.textContent = "إيقاف الموسيقى";
 
   }
 
-  musicButton.textContent = "إيقاف الموسيقى";
-
- }
-
 });
 
-/* ======================
-   زر ما مسامحاك الهارب
-====================== */
+/* زر ما مسامحاك الهارب */
 
 const notForgiveButton =
- document.getElementById("notForgiveButton");
+  document.getElementById("notForgiveButton");
 
 const forgiveButton =
- document.getElementById("forgiveButton");
+  document.getElementById("forgiveButton");
 
 const forgiveness =
- document.getElementById("forgiveness");
+  document.getElementById("forgiveness");
 
 const loveMessage =
- document.getElementById("loveMessage");
+  document.getElementById("loveMessage");
 
-function escapeButton(){
+function escapeButton() {
 
- const area =
-  forgiveness.querySelector(".love-buttons");
+  const area = forgiveness.querySelector(".love-buttons");
 
- const maxX =
-  Math.max(0,area.clientWidth-notForgiveButton.offsetWidth);
+  const maxX = Math.max(
+    0,
+    area.clientWidth - notForgiveButton.offsetWidth
+  );
 
- const maxY =
-  Math.max(0,area.clientHeight-notForgiveButton.offsetHeight);
+  const maxY = Math.max(
+    0,
+    area.clientHeight - notForgiveButton.offsetHeight
+  );
 
- const x = Math.random()*maxX;
- const y = Math.random()*maxY;
+  const x = Math.random() * maxX;
+  const y = Math.random() * maxY;
 
- notForgiveButton.style.left = x+"px";
- notForgiveButton.style.top = y+"px";
- notForgiveButton.style.right = "auto";
+  notForgiveButton.style.left = x + "px";
+  notForgiveButton.style.top = y + "px";
+  notForgiveButton.style.right = "auto";
 
 }
 
 // يهرب عند الاقتراب بالماوس
-
-notForgiveButton.addEventListener(
- "pointerenter",escapeButton
-);
+notForgiveButton.addEventListener("pointerenter", escapeButton);
 
 // يهرب عند محاولة الضغط أو اللمس
-
-notForgiveButton.addEventListener(
- "pointerdown",(event)=>{
+notForgiveButton.addEventListener("pointerdown", (event) => {
 
   event.preventDefault();
-
   escapeButton();
-
- }
-);
-
-/* ======================
-   زر مسامحاك
-====================== */
-
-forgiveButton.addEventListener("click",()=>{
-
- forgiveness.style.display = "none";
-
- loveMessage.style.display = "block";
-
- window.scrollTo({
-  top:document.body.scrollHeight,
-  behavior:"smooth"
- });
-
- // إطلاق القلوب
-
- for(let i=0;i<35;i++){
-
-  const heart = document.createElement("span");
-
-  heart.className = "floating-heart";
-
-  heart.textContent =
-   ["❤️","💕","💗","💖","💘"][
-    Math.floor(Math.random()*5)
-   ];
-
-  heart.style.left =
-   Math.random()*100+"vw";
-
-  heart.style.animationDuration =
-   (3+Math.random()*3)+"s";
-
-  heart.style.fontSize =
-   (18+Math.random()*25)+"px";
-
-  document.body.appendChild(heart);
-
-  setTimeout(()=>{
-   heart.remove();
-  },6500);
-
- }
 
 });
 
-/* ======================
-   البتلات المتحركة
-====================== */
+/* زر مسامحاك */
 
-const petals =
- document.getElementById("petals");
+forgiveButton.addEventListener("click", () => {
 
-for(let i=0;i<18;i++){
+  forgiveness.style.display = "none";
+  loveMessage.style.display = "block";
 
- const item = document.createElement("span");
+  window.scrollTo({
+    top: document.body.scrollHeight,
+    behavior: "smooth"
+  });
 
- item.className = "petal";
+  // إطلاق القلوب
+  for (let i = 0; i < 35; i++) {
 
- item.textContent =
-  Math.random()>.5 ? "✿" : "♡";
+    const heart = document.createElement("span");
 
- item.style.left =
-  Math.random()*100+"%";
+    heart.className = "floating-heart";
 
- item.style.animationDuration =
-  (12+Math.random()*14)+"s";
+    heart.textContent =
+      ["❤️", "💕", "💗", "💖", "💘"][
+        Math.floor(Math.random() * 5)
+      ];
 
- item.style.animationDelay =
-  (-Math.random()*24)+"s";
+    heart.style.left = Math.random() * 100 + "vw";
 
- item.style.fontSize =
-  (12+Math.random()*17)+"px";
+    heart.style.animationDuration =
+      (3 + Math.random() * 3) + "s";
 
- petals.appendChild(item);
+    heart.style.fontSize =
+      (18 + Math.random() * 25) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 6500);
+
+  }
+
+});
+
+/* البتلات المتحركة */
+
+const petals = document.getElementById("petals");
+
+for (let i = 0; i < 18; i++) {
+
+  const item = document.createElement("span");
+
+  item.className = "petal";
+
+  item.textContent = Math.random() > .5 ? "✿" : "♡";
+
+  item.style.left = Math.random() * 100 + "%";
+
+  item.style.animationDuration =
+    (12 + Math.random() * 14) + "s";
+
+  item.style.animationDelay =
+    (-Math.random() * 24) + "s";
+
+  item.style.fontSize =
+    (12 + Math.random() * 17) + "px";
+
+  petals.appendChild(item);
 
 }
 
